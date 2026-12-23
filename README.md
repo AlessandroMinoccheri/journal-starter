@@ -2,6 +2,19 @@
 
 A local daily journal. Write text and add images, grouped by day. Data lives on disk as JSON plus image files — no database.
 
+![Journal screenshot](docs/journal-example.png)
+
+## Features
+
+- **Daily entries:** one page per day, built from ordered text and image blocks.
+- **Text and images:** add notes, upload photos, or paste or drop an image anywhere on the page.
+- **Calendar:** jump to any date; days with entries are marked with a dot.
+- **Sidebar:** lists all days with a preview, plus a **Today** shortcut.
+- **On this day:** resurfaces what you wrote on the same date in earlier years.
+- **Autosave:** every change is saved to disk automatically.
+- **Local and private:** plain JSON plus image files, no database, no accounts, no network calls. Your data stays in `data/` and is gitignored.
+- **Zero dependencies:** only Node.js 18+; no `npm install` needed.
+
 ## Get started
 
 ```bash
@@ -53,6 +66,7 @@ npm test
 ```
 journal-starter/
 ├── server.js          HTTP server and API
+├── docs/              README screenshot
 ├── public/            UI
 │   ├── index.html
 │   ├── journal.js
