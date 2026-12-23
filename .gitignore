@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+*.log
+.env
+.env.*
+!.env.example
+
+node_modules/
+
+# Personal journal content stays local
+data/journal.json
+data/images/

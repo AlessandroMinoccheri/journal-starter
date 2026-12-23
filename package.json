@@ -1,0 +1,12 @@
+{
+  "name": "journal-starter",
+  "description": "A local, file-based daily journal with text and images",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

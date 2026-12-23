@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Journal</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <header class="brand">
+        <h1>Journal</h1>
+        <p>Days of your life</p>
+      </header>
+      <button class="today-btn" id="today-btn">Today</button>
+      <section class="calendar" id="calendar"></section>
+      <nav class="days" id="days"></nav>
+    </aside>
+    <main class="editor">
+      <header class="day-head">
+        <div>
+          <p class="eyebrow" id="weekday"></p>
+          <h2 id="title"></h2>
+        </div>
+        <p class="save-state" id="save-state">Saved</p>
+      </header>
+      <div class="scroll">
+        <section class="blocks" id="blocks"></section>
+        <section class="memories" id="memories" hidden></section>
+      </div>
+      <footer class="toolbar">
+        <button type="button" id="add-text">Add text</button>
+        <label class="file-btn">
+          Add image
+          <input type="file" id="add-image" accept="image/*" hidden />
+        </label>
+        <p class="hint">Paste or drop images anywhere</p>
+      </footer>
+    </main>
+    <script src="/journal.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
